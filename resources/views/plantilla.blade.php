@@ -87,7 +87,8 @@
                 <footer class="main-footer text-center">
                     <strong>Copyright &copy; 2020-2026 <a href="https://adminlte.io"></a>.Adrick' JR</strong><br>
                     Todos los derechos reservados.<br>
-                    Desarrollado por José González
+                    Desarrollado por José González<br>
+                    Instituto Superior Tecnológico Guayaquil
                 </footer>
             </div>
             <!-- /#page-content-wrapper -->

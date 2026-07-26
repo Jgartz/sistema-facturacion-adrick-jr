@@ -179,5 +179,4 @@ php artisan migrate:fresh --seed
 ## Créditos
 
 Copyright © 2020-2026 .Adrick' JR. Todos los derechos reservados.
-
-Desarrollado por José González
+Instituto Superior Tecnológico Guayaquil

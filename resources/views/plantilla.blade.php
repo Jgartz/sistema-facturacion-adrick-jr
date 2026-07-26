@@ -85,8 +85,9 @@
                 </section>
 
                 <footer class="main-footer text-center">
-                    <strong>Copyright &copy; 2020-2021 <a href="https://adminlte.io"></a>.Adrick' JR</strong><br>
-                    Todos los derechos reservados.
+                    <strong>Copyright &copy; 2020-2026 <a href="https://adminlte.io"></a>.Adrick' JR</strong><br>
+                    Todos los derechos reservados.<br>
+                    Desarrollado por José González
                 </footer>
             </div>
             <!-- /#page-content-wrapper -->
